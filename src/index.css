@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #faf4fc;
+  --color-brand-100: #f3e5f7;
+  --color-brand-200: #e4c7ec;
+  --color-brand-600: #6b1a7f;
+  --color-brand-700: #551465;
+  --color-brand-800: #420f4f;
+  --color-brand-900: #310a3b;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: "IBM Plex Sans Arabic", "Cairo", "Plus Jakarta Sans", sans-serif;
+    background-color: #f4f5f7;
+    color: #0f172a;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  button,
+  [role="button"] {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+}
+
+.studio-grid-bg {
+  background-color: #eef1f5;
+  background-image:
+    radial-gradient(circle, rgba(15, 23, 42, 0.08) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom sleek scrollbars for studio panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.28);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.48);
+}

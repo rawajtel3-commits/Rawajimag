@@ -1,0 +1,6 @@
+{
+  "name": "استوديو رواج التقني للرسومات",
+  "description": "أداة متكاملة لتصميم لافتات الحملات الإعلانية ومنشورات وسائل التواصل الاجتماعي بطبقات SVG قابلة للتعديل ضمن تطبيق رواج التقني.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
